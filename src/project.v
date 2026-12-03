@@ -38,7 +38,7 @@ module tt_um_mul7bits (
   // List all unused inputs to prevent warnings
   wire _unused = &{ena, clk, rst_n, 1'b0, uio_in[7]};
 
-	//Instancia ALU 
+	//Instancia multiplciador
 	mul_implementacion 	mul_u0(
 		.a_i					(ui_in 	[6:0]),
 		.b_i					(uio_in	[6:0]),	
