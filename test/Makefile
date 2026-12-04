@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v multiplicador_top_level.v mul_implementacion.v multiplicador4.v kogge_stone_adder.v full_adder.v half_adder.v carry_generator.v carry_calc.v pg.v pgx.v
+PROJECT_SOURCES = project.v multiplicador_top_level.v mul_implementacion.v multiplicador4.v kogge_stone_adder.v full_adder.v half_adder.v carry_generator.v carry_calc.v pg.v pgx.v full_adderm.v
 
 ifneq ($(GATES),yes)
 
