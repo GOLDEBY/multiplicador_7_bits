@@ -41,9 +41,9 @@ module multiplicador_top_level						(
 		
 	//Asignacion de señales internas 	
 	//Asignacion de los desplazamientos	
-	assign sm2_w = m2_w << 3'b100						;	//Genera resutlado de 12 bits (concatena con 2)
-	assign sm3_w = m3_w << 3'b100						;	//Genera resutlado de 12 bits (concatena con 2)
-	assign sm4_w = m4_w << 4'b1000					;	//Genera resultado de 16 bits (desprecias 2 mas significativos)
+	assign sm2_w = {{m2_w << 3'b100}, 4'b0}		;	//Genera resutlado de 12 bits (concatena con 2)
+	assign sm3_w = {{m3_w << 3'b100}, 4'b0}		;	//Genera resutlado de 12 bits (concatena con 2)
+	assign sm4_w = {{m4_w << 4'b1000}, 8'b0}		;	//Genera resultado de 16 bits (desprecias 2 mas significativos)
 	
 	//Instancia de lso multiplicadores 
 	multiplicador4			M1								(
