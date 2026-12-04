@@ -30,9 +30,9 @@ module multiplicador_top_level						(
 	wire		[ 7:0] m3_w									;
 	wire		[ 7:0] m4_w									;
 	//Resultados de los desplazamientos 	
-	wire		[13:0] sm2_w								;
-	wire		[13:0] sm3_w								;
-	wire		[13:0] sm4_w								;
+	wire		[11:0] sm2_w								;
+	wire		[11:0] sm3_w								;
+	wire		[15:0] sm4_w								;
 	//Resultados de las suams
 	wire		[13:0] sum0_w								;
 	wire		[13:0] sum1_w								;
