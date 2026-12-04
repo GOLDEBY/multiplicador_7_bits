@@ -36,8 +36,6 @@ module multiplicador_top_level						(
 	//Resultados de las suams
 	wire		[13:0] sum0_w								;
 	wire		[13:0] sum1_w								;
-	//Acarreos de salida general (despreciar)
-	wire 		[ 2:0] cout_w								;	
 		
 	//Asignacion de señales internas 	
 	//Asignacion de los desplazamientos	
@@ -75,23 +73,21 @@ module multiplicador_top_level						(
 		.a_i					({6'b0, {m1_w			}}	),
 	   .b_i					({2'b0, {sm2_w			}}	),
 	   .c_i					(1'b0							),
-	   .s_o					(sum0_w						),
-	   .c_o					(cout_w					[0])
+	   .s_o					(sum0_w						)
 	);
 	
 	kogge_stone_adder		ksa_M3_M4					(
 		.a_i					({2'b0, {sm3_w			}}	),
 	   .b_i					(sm4_w				[13:0]),
 	   .c_i					(1'b0							),
-	   .s_o					(sum1_w						),
-	   .c_o					(cout_w					[1])
+	   .s_o					(sum1_w						)
 	);
 	
 	kogge_stone_adder		ksa_sum0_sum1				(
 		.a_i					(sum0_w						),
 	   .b_i					(sum1_w						),
 	   .c_i					(1'b0							),
-	   .s_o					(s_o							),
-	   .c_o					(cout_w					[2])
+	   .s_o					(s_o							)
 	);
+	
 endmodule 
