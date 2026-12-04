@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Se considera un total de 14 pines de entrada, 7 para el operando A y 7 para el operando B y una salida de 14 bits 
+Este multiplicador, considera un total de 14 pines de entrada, 7 para el operando A y 7 para el operando B y una salida de 14 bits 
 
 ## How to test
 
-Se prueba mediante la asignación de valores para A y valores para B
+Se prueba mediante la asignación de valores para A y valores para B 
 
 ## External hardware
 
