@@ -106,7 +106,7 @@ module multiplicador4							(
 	);
 	
 	//Fila 2
-	full_adder		full_adder10				(
+	full_adderm		full_adder10				(
 		.a_i			(and2_w 					[0]),			
 	   .b_i			(sum0_w					[1]),			
 	   .c_i			(cout0_w					[0]),			
@@ -114,7 +114,7 @@ module multiplicador4							(
 	   .c_o			(cout1_w					[0])	
 	);
 	
-	full_adder		full_adder11				(
+	full_adderm		full_adder11				(
 		.a_i			(and2_w 					[1]),			
 	   .b_i			(sum0_w					[2]),			
 	   .c_i			(cout0_w					[1]),			
@@ -122,7 +122,7 @@ module multiplicador4							(
 	   .c_o			(cout1_w					[1])	
 	);
 	
-	full_adder		full_adder12				(
+	full_adderm		full_adder12				(
 		.a_i			(and2_w 					[2]),			
 	   .b_i			(sum0_w					[3]),			
 	   .c_i			(cout0_w					[2]),			
@@ -138,7 +138,7 @@ module multiplicador4							(
 	);
 	
 	//Fila 3
-	full_adder		full_adder20				(
+	full_adderm		full_adder20				(
 		.a_i			(and3_w 					[0]),			
 	   .b_i			(sum1_w					[1]),			
 	   .c_i			(cout1_w					[0]),			
@@ -146,7 +146,7 @@ module multiplicador4							(
 	   .c_o			(cout2_w					[0])	
 	);
 	
-	full_adder		full_adder21				(
+	full_adderm		full_adder21				(
 		.a_i			(and3_w 					[1]),			
 	   .b_i			(sum1_w					[2]),			
 	   .c_i			(cout1_w					[1]),			
@@ -154,7 +154,7 @@ module multiplicador4							(
 	   .c_o			(cout2_w					[1])	
 	);
 	
-	full_adder		full_adder22				(
+	full_adderm		full_adder22				(
 		.a_i			(and3_w 					[2]),			
 	   .b_i			(sum1_w					[3]),			
 	   .c_i			(cout1_w					[2]),			
@@ -177,7 +177,7 @@ module multiplicador4							(
 		.c_o			(cout3_w					[0])
 	);
 	
-	full_adder		full_adder31				(
+	full_adderm		full_adder31				(
 		.a_i			(sum2_w					[2]),			
 	   .b_i			(cout2_w					[1]),			
 	   .c_i			(cout3_w					[0]),			
@@ -185,7 +185,7 @@ module multiplicador4							(
 	   .c_o			(cout3_w					[1])	
 	);
 	
-	full_adder		full_adder32				(
+	full_adderm		full_adder32				(
 		.a_i			(sum2_w					[3]),			
 	   .b_i			(cout2_w					[2]),			
 	   .c_i			(cout3_w					[1]),			
